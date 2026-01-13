@@ -1,0 +1,6 @@
+@PhoneStoreAPI_HostAddress = http://localhost:5281
+
+GET {{PhoneStoreAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
